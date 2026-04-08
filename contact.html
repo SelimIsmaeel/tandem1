@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Tandem</a>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html" >About us</a>
+        <a href="service.html">Services</a>
+        <a href="contact.html" class="active">Contact us</a>
+        <!-- <a href="#" class="btn nav-btn">Book now</a> -->
+        <button href="booking.html" class="btn nav-btn">Book now</button>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+<!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Contact</h1>
+    </div>
+  </section>
+
+<!-- CONTACT CARDS -->
+<section class="contact-cards" style="background: linear-gradient(90deg, #dff4f3 0%, #f4ece5 100%)">
+  <div class="card">
+    <h3>Office</h3>
+    <p>Tandem Logistics<br>P.O.Box AW 5784<br>Accra</p>
+  </div>
+
+  <div class="card">
+    <h3>Call us</h3>
+    <p>+233-26837494</p>
+  </div>
+
+  <div class="card">
+    <h3>Mail us</h3>
+    <p>info@tandem.com</p>
+  </div>
+
+  <div class="card">
+    <h3>Office hours</h3>
+    <p>Mon-Fri: 08:00-05:00<br>Sat: 08:00-02:00</p>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="contact-form" style="background: linear-gradient(90deg, #dff4f3 0%, #f4ece5 100%)">
+  <h2>Write your message</h2>
+
+  <form id="form">
+    <div class="row">
+      <input type="text" placeholder="Full name *" required>
+      <input type="email" placeholder="Email *" required>
+    </div>
+
+    <div class="row">
+      <input type="text" placeholder="Phone *" required>
+      <input type="text" placeholder="City *" required>
+    </div>
+
+    <input type="text" placeholder="Subject">
+
+    <textarea placeholder="Type your message here..." required></textarea>
+
+    <button type="submit" class="submit-btn">Send message</button>
+  </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Tandem</h3>
+        <p>
+          When you're moving from your old house to a new location, there are thousands of things to be taken care of. We're your assistant.
+        </p>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact us</h3>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Tandem Logistics, 90 Box 445788 Accra</li>
+          <li><i class="fa-solid fa-envelope"></i> info@tandem.com</li>
+          <li><i class="fa-solid fa-phone"></i> +233 24837494</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // FORM SUBMIT
+  document.getElementById("form").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Message sent successfully!");
+    this.reset();
+  });
+
+  // MOBILE MENU TOGGLE
+  const menuToggle = document.getElementById("menuToggle");
+  const navMenu = document.getElementById("navMenu");
+
+  menuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("show");
+  });
+</script>
+</body>
+</html>
